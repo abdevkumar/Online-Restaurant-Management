@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon" />
+  <title>View Booking | THE VEGAS STUDIO</title>
+  <link rel="stylesheet" href="view.css">
+</head>
+
+<body>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Header -->
+  <div id="nav" style="
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 50px;
+    font-family: 'Poppins', sans-serif;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+">
+
+    <!-- Logo and Brand -->
+    <div style="display: flex; align-items: center; gap: 15px;">
+      <img src="cravorylogo.png" alt="Cravory Logo" style="width: 60px; height: 60px; object-fit: contain;">
+      <h2 style="color: white; margin: 0; font-size: 22px;">Cravory</h2>
+    </div>
+
+    <!-- Navigation Links -->
+    <ul style="display: flex; gap: 30px; list-style: none; margin: 0; padding: 0;">
+      <li><a class="nav__link" href="./index.html"
+          style="color: white; text-decoration: none; font-weight: 500; transition: 0.3s;">Home</a></li>
+      <li><a class="nav__link" href="../Menu/menu.html"
+          style="color: white; text-decoration: none; font-weight: 500; transition: 0.3s;">Menu</a></li>
+      <li><a class="nav__link" href="./about.html"
+          style="color: white; text-decoration: none; font-weight: 500; transition: 0.3s;">About</a></li>
+      <li><a class="nav__link" href="../FeedBackForm/feedback.html"
+          style="color: white; text-decoration: none; font-weight: 500; transition: 0.3s;">Feedback</a></li>
+      <li><a class="nav__link" href="../Online Booking Form/booking.html"
+          style="color: white; text-decoration: none; font-weight: 500; transition: 0.3s;">Book Table</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <form action="view_booking.php" method="POST" onsubmit="return validateForm()">
+      <h1 style="text-align:center; font-weight:700;">View Booking</h1>
+      <input class="info" type="email" name="email" placeholder="Enter your Email" required />
+      <input class="info" type="password" name="password" placeholder="Enter your Password" required />
+      <button type="submit">View Booking</button>
+    </form>
+  </main>
+
+  <!-- Cravory Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <!-- Brand Section -->
+      <div class="footer-brand">
+        <img src="cravorylogo.png" alt="Cravory Logo" class="footer-logo">
+        <p class="tagline">“Savor the Flavor — Every Bite Tells a Story”</p>
+        <p class="desc">Cravory is more than food — it's an experience. Serving modern cuisine with a traditional soul,
+          right in the heart of the city.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="../Home/home.html">Home</a></li>
+          <li><a href="../Menu/menu.html">Menu</a></li>
+          <li><a href="../About Us/about.html">About Us</a></li>
+          <li><a href="../FeedBackForm/feedback.html">Feedback</a></li>
+          <li><a href="../Online Booking Form/booking.html">Book a Table</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <p><strong>Email:</strong> hello@cravory.com</p>
+        <p><strong>Phone:</strong> +92 308 8333132</p>
+        <p><strong>Location:</strong> DHA Phase 2, Karachi, Pakistan</p>
+      </div>
+
+      <!-- Follow Us -->
+      <div class="footer-social">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="#"><img src="facebook-icon.png" alt="Facebook" /></a>
+          <a href="#"><img src="instagram-icon.png" alt="Instagram" /></a>
+          <a href="#"><img src="twitter-icon.png" alt="Twitter" /></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Strip -->
+    <div class="footer-bottom">
+      <p>&copy; 2025 Cravory Restaurant. Crafted with ❤️ for food lovers everywhere.</p>
+    </div>
+  </footer>
+  </div>
+
+  <script>
+    function validateForm() {
+      const email = document.querySelector('input[name="email"]').value.trim();
+      const password = document.querySelector('input[name="password"]').value.trim();
+
+      if (!email || !password) {
+        alert("Please fill in all required fields.");
+        return false;
+      }
+
+      // Additional checks can be added here
+      return true;
+    }
+  </script>
+</body>
+
+</html>

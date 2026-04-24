@@ -1,0 +1,89 @@
+ body {
+      margin: 0;
+      background: url('https://thumbs.dreamstime.com/b/healthy-fresh-salad-avocado-greens-arugula-spinach-pomegranate-plate-over-grey-background-healthy-vegan-food-clean-eating-132105748.jpg') no-repeat center center/cover;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: black; 
+      color: #333;
+      padding: 40px;
+    }
+
+    .survey-container {
+      max-width: 800px;
+      margin: auto;
+      background-color: rgba(255, 255, 255, 0.95);
+      border-radius: 12px;
+      padding: 30px 40px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .header img {
+      width: 60px;
+      height: 60px;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin: 0;
+    }
+
+    p.description {
+      margin-top: 10px;
+      font-size: 15px;
+      color:grey;
+    }
+
+    h2.section-title {
+      margin-top: 30px;
+      margin-bottom: 10px;
+      color: black;
+    }
+
+    .table-section {
+      margin-bottom: 30px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      text-align: center;
+      padding: 10px 8px;
+    }
+
+    th {
+      color: #333;
+      font-weight: 600;
+    }
+
+    td:first-child {
+      text-align: left;
+      color: #444;
+    }
+
+    input[type="radio"] {
+      transform: scale(1.2);
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color:black;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: black;
+    }

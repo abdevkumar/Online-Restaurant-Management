@@ -1,0 +1,181 @@
+  body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-image: url('https://thumbs.dreamstime.com/b/healthy-fresh-salad-avocado-greens-arugula-spinach-pomegranate-plate-over-grey-background-healthy-vegan-food-clean-eating-132105748.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #fff;
+    }
+
+    #container {
+      backdrop-filter: blur(10px);
+      background-color: rgba(0, 0, 0, 0.6);
+      min-height: 100vh;
+    }
+
+    nav {
+      background-color: rgba(0, 0, 0, 0.8);
+      display: flex;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    nav img {
+      width: 100px;
+      height: auto;
+    }
+
+    nav ul {
+      color: white;
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      margin-left: auto;
+      font-weight: 600;
+      font-size: 16px;
+    }
+
+    .nav__link {
+      color: white;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .nav__link:hover {
+      color: #ffcc00;
+    }
+
+    main {
+      max-width: 600px;
+      margin: 60px auto;
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    input[type="email"],
+    input[type="password"] {
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      outline: none;
+    }
+
+    button {
+      background-color: black;
+      padding: 15px 50px;
+      color: white;
+      border: none;
+      border-radius: 15px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #333;
+    }
+
+    footer {
+      background-color: rgba(0, 0, 0, 0.85);
+      padding: 40px 20px;
+      color: white;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+    .footer {
+      background-color: #111;
+      color: white;
+      font-family: 'Poppins', sans-serif;
+      padding: 50px 60px 20px;
+    }
+    
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+    }
+    
+    .footer-brand {
+      max-width: 280px;
+    }
+    
+    .footer-logo {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 15px;
+    }
+    
+    .tagline {
+      font-style: italic;
+      font-size: 16px;
+      margin: 10px 0;
+    }
+    
+    .desc {
+      font-size: 14px;
+      color: #ccc;
+    }
+    
+    .footer-links h3,
+    .footer-contact h3,
+    .footer-social h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: #f5c518;
+    }
+    
+    .footer-links ul,
+    .footer-contact p,
+    .footer-social .social-icons {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    
+    .footer-links ul li,
+    .footer-contact p {
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+    
+    .footer-links ul li a {
+      text-decoration: none;
+      color: #ccc;
+      transition: 0.3s;
+    }
+    
+    .footer-links ul li a:hover {
+      color: white;
+    }
+    
+    .footer-social .social-icons a img {
+      width: 24px;
+      margin-right: 10px;
+      filter: brightness(0.8);
+      transition: 0.3s;
+    }
+    
+    .footer-social .social-icons a:hover img {
+      filter: brightness(1.2);
+    }
+    
+    .footer-bottom {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 13px;
+      border-top: 1px solid #333;
+      padding-top: 15px;
+      color: #aaa;
+    }

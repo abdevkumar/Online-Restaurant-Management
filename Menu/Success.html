@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order Placed | Cravory</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background: linear-gradient(to bottom right, #0d0d0d, #1c1c1c);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+    }
+
+    .card {
+      background-color: #222;
+      padding: 40px 30px;
+      border-radius: 16px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.08);
+      text-align: center;
+      width: 90%;
+      max-width: 500px;
+      border: 1px solid #333;
+      animation: fadeIn 0.8s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card h1 {
+      font-size: 28px;
+      margin-bottom: 15px;
+      color: #00ff99;
+    }
+
+    .card p {
+      font-size: 16px;
+      color: #ccc;
+      margin-bottom: 30px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .buttons a {
+      padding: 12px 25px;
+      background-color: black;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      border: 2px solid white;
+      transition: all 0.3s;
+    }
+
+    .buttons a:hover {
+      background-color: white;
+      color: black;
+      border: 2px solid white;
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="card">
+    <h1>🎉 Order Successfully Placed!</h1>
+    <p>Thank you for ordering with Cravory. Your delicious food will be on its way shortly!</p>
+    
+    <div class="buttons">
+      <a href="menu.html">Back to Menu</a>
+      <a href="../Home/home.html">Home Page</a>
+    </div>
+  </div>
+</body>
+</html>

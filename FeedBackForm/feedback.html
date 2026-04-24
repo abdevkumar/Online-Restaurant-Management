@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cravory's Customer Satisfaction Survey</title>
+  <link rel="stylesheet" href="feedback.css">
+  <script src="script.js"></script>
+  </head>
+<body>
+  <div class="survey-container">
+    <div class="header">
+      <h1>Cravory's Customer Satisfaction Survey</h1>
+    </div>
+    <p class="description">
+      Our restaurant pays excellent care and consideration towards providing the best food and table service. 
+      We would appreciate your time in our customer satisfaction survey. I appreciate your support!
+    </p>
+
+    <form id="surveyForm">
+      <div class="table-section">
+        <h2 class="section-title">Food Quality</h2>
+        <table>
+          <tr>
+            <th></th>
+            <th>Very Poor</th>
+            <th>Poor</th>
+            <th>Fair</th>
+            <th>Good</th>
+            <th>Excellent</th>
+          </tr>
+          <tr>
+            <td>Freshness</td>
+            <td><input type="radio" name="freshness" value="Very Poor"></td>
+            <td><input type="radio" name="freshness" value="Poor"></td>
+            <td><input type="radio" name="freshness" value="Fair"></td>
+            <td><input type="radio" name="freshness" value="Good"></td>
+            <td><input type="radio" name="freshness" value="Excellent"></td>
+          </tr>
+          <tr>
+            <td>Menu diversity</td>
+            <td><input type="radio" name="menu" value="Very Poor"></td>
+            <td><input type="radio" name="menu" value="Poor"></td>
+            <td><input type="radio" name="menu" value="Fair"></td>
+            <td><input type="radio" name="menu" value="Good"></td>
+            <td><input type="radio" name="menu" value="Excellent"></td>
+          </tr>
+          <tr>
+            <td>Ambiance</td>
+            <td><input type="radio" name="ambiance" value="Very Poor"></td>
+            <td><input type="radio" name="ambiance" value="Poor"></td>
+            <td><input type="radio" name="ambiance" value="Fair"></td>
+            <td><input type="radio" name="ambiance" value="Good"></td>
+            <td><input type="radio" name="ambiance" value="Excellent"></td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="table-section">
+        <h2 class="section-title">Service Quality</h2>
+        <table>
+          <tr>
+            <th></th>
+            <th>Very Poor</th>
+            <th>Poor</th>
+            <th>Fair</th>
+            <th>Good</th>
+            <th>Excellent</th>
+          </tr>
+          <tr>
+            <td>Response time of the staff</td>
+            <td><input type="radio" name="response" value="Very Poor"></td>
+            <td><input type="radio" name="response" value="Poor"></td>
+            <td><input type="radio" name="response" value="Fair"></td>
+            <td><input type="radio" name="response" value="Good"></td>
+            <td><input type="radio" name="response" value="Excellent"></td>
+          </tr>
+          <tr>
+            <td>Politeness of the staff</td>
+            <td><input type="radio" name="politeness" value="Very Poor"></td>
+            <td><input type="radio" name="politeness" value="Poor"></td>
+            <td><input type="radio" name="politeness" value="Fair"></td>
+            <td><input type="radio" name="politeness" value="Good"></td>
+            <td><input type="radio" name="politeness" value="Excellent"></td>
+          </tr>
+          <tr>
+            <td>Overall Service</td>
+            <td><input type="radio" name="service" value="Very Poor"></td>
+            <td><input type="radio" name="service" value="Poor"></td>
+            <td><input type="radio" name="service" value="Fair"></td>
+            <td><input type="radio" name="service" value="Good"></td>
+            <td><input type="radio" name="service" value="Excellent"></td>
+          </tr>
+        </table>
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+  <script>
+        document.getElementById("surveyForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("Thank you for your feedback!");
+    });
+</script>
+</body>
+</html>
